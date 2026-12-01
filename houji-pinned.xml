@@ -2,7 +2,7 @@
 <manifest>
   <remote name="houji-github" fetch="ssh://git@github.com/" pushurl="ssh://git@github.com/" />
   <remote name="houji-clo" fetch="https://git.codelinaro.org/clo/la/" />
-  <project name="SM8650Dev/android_kernel_xiaomi_houji" path="kernel/xiaomi/houji" remote="houji-github" revision="5600c93b5fbfee0ae9f27bde1eaf2eb1b3c793dd" upstream="lineage-23.2" />
+  <project name="SM8650Dev/android_kernel_xiaomi_houji" path="kernel/xiaomi/houji" remote="houji-github" revision="8fd3929dc23033b78bca6f031b3b88c3aed0c061" upstream="lineage-23.2" />
   <project name="SM8650Dev/android_kernel_xiaomi_houji-devicetrees" path="kernel/xiaomi/houji-devicetrees" remote="houji-github" revision="21b686ad96050799a38d22a42e7fa6d768189cdf" upstream="lineage-23.2" />
   <project name="SM8650Dev/android_kernel_xiaomi_houji-camera" path="kernel/xiaomi/houji-modules/camera" remote="houji-github" revision="836600b55b3b87dc225bb1f25eb4e51e39a5d52f" upstream="lineage-23.2" />
   <project name="SM8650Dev/android_kernel_xiaomi_houji-camera-devicetree" path="kernel/xiaomi/houji-modules/camera-devicetree" remote="houji-github" revision="a659ac0f7627ff900fc12a86321fb1e368e1b444" upstream="lineage-23.2" />
